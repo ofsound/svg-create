@@ -1,0 +1,14 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "svg-create",
+  "compatibility_date": "2026-03-30",
+  "routes": [
+    {
+      "pattern": "svg.ofsound.net",
+      "zone_name": "ofsound.net",
+      "custom_domain": true
+    }
+  ],
+  "assets": { "directory": "./dist/client", "binding": "ASSETS" },
+  "main": "./src/cloudflare.ts"
+}
